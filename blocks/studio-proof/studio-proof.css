@@ -1,4 +1,6 @@
 .studio-proof {
   border-inline-start: 4px solid currentcolor;
+  border-start-end-radius: 8px;
+  border-end-end-radius: 8px;
   padding: 24px;
 }
