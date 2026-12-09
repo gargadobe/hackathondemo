@@ -1,0 +1,140 @@
+.search-temp-4 {
+  --search-temp-4-surface: color-mix(in srgb, var(--link-color) 6%, var(--light-color));
+  --search-temp-4-border: color-mix(in srgb, var(--link-color) 22%, var(--background-color));
+  --search-temp-4-shadow: color-mix(in srgb, var(--text-color) 8%, transparent);
+
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  border-radius: 24px;
+  padding: 32px 20px;
+  background-color: var(--search-temp-4-surface);
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  box-shadow: 0 12px 32px var(--search-temp-4-shadow);
+}
+
+.search-temp-4 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+}
+
+.search-temp-4 .search-temp-4-field {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.search-temp-4 .search-temp-4-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.search-temp-4 input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 80px;
+  margin: 0;
+  border: 1px solid var(--search-temp-4-border);
+  border-radius: 12px;
+  padding: 20px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font: inherit;
+  font-size: var(--body-font-size-s);
+  line-height: 1.25;
+  box-shadow: 0 4px 12px var(--search-temp-4-shadow);
+  transition: border-color 0.2s;
+}
+
+.search-temp-4 input::placeholder {
+  color: var(--dark-color);
+  opacity: 1;
+}
+
+.search-temp-4 input:hover {
+  border-color: var(--link-color);
+}
+
+.search-temp-4 button.button {
+  width: 80%;
+  min-height: 52px;
+  font-size: var(--body-font-size-s);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.search-temp-4 button.button.accent {
+  border-color: var(--link-color);
+  background-color: var(--link-color);
+  color: var(--background-color);
+}
+
+.search-temp-4 button.button.accent:hover,
+.search-temp-4 button.button.accent:focus-visible {
+  border-color: var(--link-hover-color);
+  background-color: var(--link-hover-color);
+}
+
+.search-temp-4 input:focus-visible,
+.search-temp-4 button.button:focus-visible {
+  outline: 3px solid var(--link-color);
+  outline-offset: 4px;
+}
+
+.search-temp-4 .search-temp-4-status {
+  margin: 24px 0 0;
+  color: var(--dark-color);
+  font-size: var(--body-font-size-s);
+  overflow-wrap: anywhere;
+}
+
+.search-temp-4 .search-temp-4-results {
+  margin: 16px 0 0;
+  padding-left: 24px;
+  font-size: var(--body-font-size-s);
+  overflow-wrap: anywhere;
+}
+
+.search-temp-4 .search-temp-4-results li + li {
+  margin-top: 12px;
+}
+
+.search-temp-4 .search-temp-4-status:empty,
+.search-temp-4 .search-temp-4-results[hidden] {
+  display: none;
+}
+
+@media (width >= 900px) {
+  .search-temp-4 {
+    padding: 48px 7.5%;
+  }
+
+  .search-temp-4 form {
+    gap: 40px;
+  }
+
+  .search-temp-4 input {
+    min-height: 112px;
+    padding: 24px 32px;
+    font-family: var(--heading-font-family);
+    font-size: var(--heading-font-size-l);
+  }
+
+  .search-temp-4 button.button {
+    width: 70%;
+    min-height: 64px;
+    font-size: var(--body-font-size-m);
+  }
+}
